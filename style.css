@@ -1,0 +1,141 @@
+<style>
+.ptet-sections {
+  padding: 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  min-height: 100vh;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.grid-box {
+  display: block;
+  border: none;
+  padding: 25px;
+  border-radius: 12px;
+  background: white;
+  text-decoration: none;
+  color: #2c3e50;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.grid-box::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 100%;
+  background: #0A66C2;
+  transition: width 0.3s ease;
+}
+
+.grid-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  background: #f8f9fa;
+}
+
+.grid-box:hover::before {
+  width: 8px;
+  background: #FF6B35;
+}
+
+.grid-box h3 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #2c3e50;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.grid-box p {
+  color: #6c757d;
+  margin-bottom: 15px;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
+.grid-box ul {
+  margin: 15px 0 0;
+  padding-left: 20px;
+  list-style: none;
+}
+
+.grid-box li {
+  position: relative;
+  padding: 5px 0;
+  color: #495057;
+  font-size: 0.9rem;
+}
+
+.grid-box li::before {
+  content: "✓";
+  position: absolute;
+  left: -20px;
+  color: #28a745;
+  font-weight: bold;
+}
+
+.quiz-stats {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #495057;
+}
+
+.start-quiz-btn {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #0A66C2;
+  color: white;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease;
+  margin-top: 15px;
+}
+
+.start-quiz-btn:hover {
+  background: #084d94;
+}
+
+.grid-box:nth-child(1) { border-left: 5px solid #0A66C2; }
+.grid-box:nth-child(2) { border-left: 5px solid #FF6B35; }
+.grid-box:nth-child(3) { border-left: 5px solid #28a745; }
+.grid-box:nth-child(4) { border-left: 5px solid #6f42c1; }
+
+.grid-box:nth-child(1):hover { border-left-color: #0A66C2; }
+.grid-box:nth-child(2):hover { border-left-color: #FF6B35; }
+.grid-box:nth-child(3):hover { border-left-color: #28a745; }
+.grid-box:nth-child(4):hover { border-left-color: #6f42c1; }
+
+@media (max-width: 768px) {
+  .grid-container {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .grid-box {
+    padding: 20px;
+  }
+  
+  .grid-box h3 {
+    font-size: 1.2rem;
+  }
+}
+</style>
